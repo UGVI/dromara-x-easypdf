@@ -36,7 +36,7 @@ public class BeetlTemplaterTest extends BaseTest {
             Map<String, Object> data = new HashMap<>();
             data.put("title", "Hello World");
             BeetlTemplater templater = PdfHandler.getDocumentTemplater().getBeetlTemplater();
-            templater.setTemplatePath("template/beetl");
+            templater.setTemplatePath("E:\\PDF\\pdfbox\\template\\beetl");
             templater.setTemplateName("template.html");
             templater.setTemplateData(data);
             String content = templater.getHtmlContent();
